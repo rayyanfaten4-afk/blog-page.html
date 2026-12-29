@@ -1,0 +1,108 @@
+﻿
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A blog article about semantic HTML and modern web development">
+  <title>Getting Started with Semantic HTML5 | Tech Insights</title>
+</head>
+<body>
+  <!-- TODO 1 & 2: PAGE HEADER WITH NAVIGATION -->
+  <header>
+    <h1>Tech Insights</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#articles">Articles</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- TODO 3, 4 & 6: MAIN CONTENT WITH ARTICLE -->
+  <main>
+    <article id="articles">
+      <header>
+        <h2>Getting Started with Semantic HTML5</h2>
+        <p>
+          By <strong>Faten Rayyan</strong> |
+          <time datetime="2026-03-26">March 26, 2026</time>
+        </p>
+      </header>
+
+      <p>
+        Semantic HTML gives meaning to web content rather than merely describing how it looks.
+        By choosing elements such as <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>,
+        <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code>, and
+        <code>&lt;footer&gt;</code>, developers build pages that are easier to maintain and understand.
+      </p>
+
+      <h3>Why Structure Matters for Accessibility and SEO</h3>
+      <p>
+        Screen readers rely on landmark elements to help users jump directly to navigation or main
+        content. Search engines also use document structure to evaluate topical relevance and rank
+        pages more accurately.
+      </p>
+
+      <!-- TODO 4: Figure with image -->
+      <figure>
+        <img
+          src="https://placehold.co/600x300/png?text=Semantic+HTML5+Layout"
+          alt="Diagram illustrating a semantic HTML5 page layout with header, nav, main, article, aside, and footer"
+          width="600"
+        >
+        <figcaption>Figure 1: Logical layout of a semantic HTML5 blog article page.</figcaption>
+      </figure>
+
+      <p>
+        Replacing generic wrapper containers with meaningful tags reduces clutter and makes
+        collaboration across design, frontend, and systems teams far smoother.
+      </p>
+
+      <!-- TODO 6: Embedded YouTube video -->
+      <h3>Video Tutorial</h3>
+      <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/kUMe1FH4CHE"
+        title="HTML Full Course - Build a Website Tutorial"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen
+      ></iframe>
+    </article>
+  </main>
+
+  <!-- TODO 5: SIDEBAR -->
+  <aside id="about">
+    <section aria-label="Related Articles">
+      <h3>Related Articles</h3>
+      <ul>
+        <li><a href="#css-flexbox">CSS Flexbox Guide</a></li>
+        <li><a href="#js-basics">JavaScript Basics</a></li>
+        <li><a href="#responsive-design">Responsive Design Principles</a></li>
+        <li><a href="#accessibility-checklist">Web Accessibility Checklist</a></li>
+      </ul>
+    </section>
+
+    <section aria-label="About the Author">
+      <h3>About the Author</h3>
+      <p>
+        Faten Rayyan is a graphic designer and Management Information Systems student focused on
+        UI/UX prototyping, relational databases, and clean web fundamentals.
+      </p>
+    </section>
+  </aside>
+
+  <!-- TODO 7: PAGE FOOTER -->
+  <footer id="contact">
+    <address>
+      Contact: <a href="mailto:faten.blog@example.com">faten.blog@example.com</a>
+    </address>
+    <p>&copy; 2026 Tech Insights. All rights reserved.</p>
+  </footer>
+</body>
+</html>
